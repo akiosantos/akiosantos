@@ -19,5 +19,5 @@
 
 ## 📫 Contato
 
-- LinkedIn: https://linkedin.com/in/seu-link
-- Email: seuemail@email.com
+- LinkedIn: hthttps://www.linkedin.com/in/lucasakio/
+- Email: lucasakio18@gmail.com
