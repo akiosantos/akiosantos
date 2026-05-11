@@ -8,6 +8,7 @@
 - ASP.NET
 - Python
 - SQL Server
+- Java
 - JavaScript
 - HTML/CSS
 
